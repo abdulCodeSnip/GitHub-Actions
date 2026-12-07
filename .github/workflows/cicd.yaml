@@ -14,18 +14,21 @@ jobs:
         run: echo "Cloning GitHub Repo"
         
   build:
+    needs: [code]
     runs-on: ubuntu-latest
     steps:
       - name: Building Code
         run: echo "Building GitHub Code along with Docker"
         
   test:
+    needs: [build]
     runs-on: ubuntu-latest
     steps:
       - name: Testing Code
         run: "Testing GitHub Code"
         
   deploy:
+    needs: [build,test]
     runs-on: ubuntu-latest
     steps:
       - name: Deploy Code
