@@ -1,0 +1,25 @@
+# Workflows
+# Should have a Name
+name: FirstGHA
+
+on: 
+  workflow_dispatch:
+
+      
+# Jobs in workflows are executable steps. By default, multiple jobs run in parallel in the same compute environment
+# Jobs must be inside a Workflow
+jobs:
+  hello-gha:
+
+    # An ephemeral container generated automatically by GitHub (Ubuntu container)
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Greet Everyone"
+        run: echo "You're here to say anything? A message from GitHub Actions"
+  
+  
+# Steps
+# Steps must be inside a Job
+
+# Actions
+# Actions should be inside the Steps
