@@ -1,0 +1,39 @@
+# Workflow for automating CI/CD such as cloning the code, building it, testing and deploying that code
+
+name: CICD
+
+on: 
+  workflow_dispatch:
+
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clone Repo
+        run: echo "Cloning GitHub Repo"
+        
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Building Code
+        run: echo "Building GitHub Code along with Docker"
+        
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Testing Code
+        run: "Testing GitHub Code"
+        
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy Code
+        run: echo "Deploying code to AWS"
+
+
+
+
+
+
+  
