@@ -24,8 +24,8 @@ jobs:
     needs: [build]
     runs-on: ubuntu-latest
     steps:
-      - name: Running Tests
-        run: "Testing GitHub Code"
+      - name: Testing the Code
+        run:  echo "Testing GitHub Code"
         
   deploy:
     needs: [build,test]
