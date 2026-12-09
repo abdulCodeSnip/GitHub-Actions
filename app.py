@@ -7,5 +7,5 @@ else if age >= 18 and age <= 30:
   print("A young Adult")
 else if age >= 30 and age <= 45:
   print("Adult Man")
-else  
+else:
   print("Old Man")
