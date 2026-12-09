@@ -19,3 +19,8 @@ jobs:
       # This step will install the Python linter
       - name: Install Python Linter
         run: pip install ruff
+
+      # Run the linter to check the code
+      - name: Running Code Linter
+        run: ruff check .
+      
